@@ -1,0 +1,14 @@
+Z:\Console App\Day2_Activity5_Console\bin\Debug\net8.0\Day2_Activity5_Console..exe
+Z:\Console App\Day2_Activity5_Console\bin\Debug\net8.0\Day2_Activity5_Console..deps.json
+Z:\Console App\Day2_Activity5_Console\bin\Debug\net8.0\Day2_Activity5_Console..runtimeconfig.json
+Z:\Console App\Day2_Activity5_Console\bin\Debug\net8.0\Day2_Activity5_Console..dll
+Z:\Console App\Day2_Activity5_Console\bin\Debug\net8.0\Day2_Activity5_Console..pdb
+Z:\Console App\Day2_Activity5_Console\obj\Debug\net8.0\Day2_Activity5_Console..GeneratedMSBuildEditorConfig.editorconfig
+Z:\Console App\Day2_Activity5_Console\obj\Debug\net8.0\Day2_Activity5_Console..AssemblyInfoInputs.cache
+Z:\Console App\Day2_Activity5_Console\obj\Debug\net8.0\Day2_Activity5_Console..AssemblyInfo.cs
+Z:\Console App\Day2_Activity5_Console\obj\Debug\net8.0\Day2_Activity5_Console..csproj.CoreCompileInputs.cache
+Z:\Console App\Day2_Activity5_Console\obj\Debug\net8.0\Day2_Activity5_Console..dll
+Z:\Console App\Day2_Activity5_Console\obj\Debug\net8.0\refint\Day2_Activity5_Console..dll
+Z:\Console App\Day2_Activity5_Console\obj\Debug\net8.0\Day2_Activity5_Console..pdb
+Z:\Console App\Day2_Activity5_Console\obj\Debug\net8.0\Day2_Activity5_Console..genruntimeconfig.cache
+Z:\Console App\Day2_Activity5_Console\obj\Debug\net8.0\ref\Day2_Activity5_Console..dll
